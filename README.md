@@ -45,9 +45,9 @@ dsh plugin --profile web add '@dsh-community/dsh-paste-input@github:lhh010/dsh-p
 
 兼容数据拉取失败或无该版本条目时，自动回退为旧的普通升级提示（离线安全）。**发版时需同步维护 `compatibility.json`**（与版本表/变更记录同一步骤新增一行）。
 
-### 2026-12-19 · v0.2.23 — 声明支持 dsh-v0.3.0-rc.1 ~ rc.4
+### 2026-12-25 · v0.2.23 — 声明支持 dsh-v0.3.0-rc.1 ~ rc.5
 
-- **声明**：支持 dsh-v0.3.0-rc.1 / rc.2 / rc.3 / rc.4（2026-12-19 实机验证：rc.4 上本插件 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12、Session 职责重拆、前端产物加载标准化均不触及本插件注入面——本插件无 peerDependencies，只依赖 `conversation.input.*` 插槽与 `webServer` 路由注册，两者在 0.3.0 线保持不变）
+- **声明**：支持 dsh-v0.3.0-rc.1 / rc.2 / rc.3 / rc.4 / rc.5（2026-12-25 实机验证：rc.5 上本插件 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12、Session 职责重拆、前端产物加载标准化均不触及本插件注入面——本插件无 peerDependencies，只依赖 `conversation.input.*` 插槽与 `webServer` 路由注册，两者在 0.3.0 线保持不变）
 - **补登**：v0.2.9 → v0.2.23 期间各版本的宿主支持范围以 [compatibility.json](compatibility.json) 为准（该文件每次发版均有维护，变更记录未同步）
 
 ### 2026-09-30 · v0.2.6 — 桌面端粘贴上传修复（纯插件侧，零宿主改动）
@@ -352,4 +352,3 @@ hip 全链路可用；0811 与 0812 最终快照实机 boot 验证通过（见�
 ### 2026-10-11 · v0.2.9 — 声明支持 dsh-v0.2.1-alpha.2
 
 - **声明**：支持 dsh-v0.2.1-alpha.2（升级实机验证：web profile `--dump-config` 全插件行加载、peer 校验零错误；宿主启动监听正常；零适配改动）；双 bundle `node --check` 通过
-
