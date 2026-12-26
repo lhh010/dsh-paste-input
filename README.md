@@ -45,6 +45,10 @@ dsh plugin --profile web add '@dsh-community/dsh-paste-input@github:lhh010/dsh-p
 
 兼容数据拉取失败或无该版本条目时，自动回退为旧的普通升级提示（离线安全）。**发版时需同步维护 `compatibility.json`**（与版本表/变更记录同一步骤新增一行）。
 
+### 2026-12-26 · v0.2.23 — 声明支持 dsh-v0.4.0-alpha.2
+
+- **声明**：支持 dsh-v0.4.0-alpha.2（2026-12-26 实机验证：alpha.2 上本插件 active 零适配；0.4.0 的 Agent / Cordis / Workspace / Forge / 输入触发器等迁移面均不触及本插件使用的 `conversation.input.*` 插槽与 `webServer` 路由注册）。
+
 ### 2026-12-25 · v0.2.23 — 声明支持 dsh-v0.3.0-rc.1 ~ rc.5
 
 - **声明**：支持 dsh-v0.3.0-rc.1 / rc.2 / rc.3 / rc.4 / rc.5（2026-12-25 实机验证：rc.5 上本插件 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12、Session 职责重拆、前端产物加载标准化均不触及本插件注入面——本插件无 peerDependencies，只依赖 `conversation.input.*` 插槽与 `webServer` 路由注册，两者在 0.3.0 线保持不变）
