@@ -45,6 +45,10 @@ dsh plugin --profile web add '@dsh-community/dsh-paste-input@github:lhh010/dsh-p
 
 兼容数据拉取失败或无该版本条目时，自动回退为旧的普通升级提示（离线安全）。**发版时需同步维护 `compatibility.json`**（与版本表/变更记录同一步骤新增一行）。
 
+### 2027-01-02 · v0.2.23 — 声明支持 dsh-v0.4.0-rc.2
+
+- **声明**：支持 dsh-v0.4.0-rc.2（2027-01-02 实机验证：rc.2 上本插件 active 零适配；rc.2 相对 rc.1 仅变更 POSIX 下 `write` / `apply_patch` 新建文件权限为 0644 并修复分叉按钮显示，不触及本插件注入面）。
+
 ### 2026-12-31 · v0.2.23 — 声明支持 dsh-v0.4.0-rc.1
 
 - **声明**：支持 dsh-v0.4.0-rc.1（2026-12-31 实机验证：rc.1 上本插件 active 零适配；rc.1 相对 alpha.2 仅新增 LLM 类型映射声明位置一项指南，且只影响类型检查，不触及本插件使用的 `conversation.input.*` 插槽与 `webServer` 路由注册）。
